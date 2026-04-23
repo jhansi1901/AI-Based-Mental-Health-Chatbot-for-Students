@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Mental Health Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🧠 Student Mental Health Assistant</h2>
+
+    <!-- Mood Selection -->
+    <div class="mood">
+        <p>Select your mood:</p>
+        <button onclick="setMood('happy')">😊</button>
+        <button onclick="setMood('sad')">😔</button>
+        <button onclick="setMood('anxious')">😟</button>
+    </div>
+
+    <!-- Chat -->
+    <div id="chat-box"></div>
+
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="Talk to me...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <!-- Motivation -->
+    <button onclick="showMotivation()">💡 Motivation</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
